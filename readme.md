@@ -1,6 +1,6 @@
 # Alpenia Assurances — Data Engineering avec Databricks
 
-## 1. Présentation du projet
+## 1. Présentation du projet final
 
 Ce projet consiste à concevoir et mettre en œuvre un pipeline de données pour **Alpenia Assurances**, dans un environnement Databricks.
 
